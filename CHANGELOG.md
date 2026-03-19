@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.87.0 (2026-03-19)
+
+Full Changelog: [v0.86.0...v0.87.0](https://github.com/anthropics/anthropic-sdk-python/compare/v0.86.0...v0.87.0)
+
+### Features
+
+* **client:** add error type field to APIStatusError ([#1587](https://github.com/anthropics/anthropic-sdk-python/issues/1587)) ([0dfb35e](https://github.com/anthropics/anthropic-sdk-python/commit/0dfb35e37457daf0a9707ff4304fcb04ddb5f6c9))
+
 ## 0.86.0 (2026-03-18)
 
 Full Changelog: [v0.85.0...v0.86.0](https://github.com/anthropics/anthropic-sdk-python/compare/v0.85.0...v0.86.0)
